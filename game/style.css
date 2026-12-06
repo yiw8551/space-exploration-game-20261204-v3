@@ -1,0 +1,30 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05070f;
+  color: #dfe9ff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+  width: 1280px;
+  height: 800px;
+  border: 1px solid #3a4a6a;
+  border-radius: 8px;
+  background: #05070f;
+}
+
+.help {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: #9fb2d8;
+  text-align: center;
+}
